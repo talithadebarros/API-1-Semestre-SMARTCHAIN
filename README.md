@@ -149,29 +149,54 @@ Os dashboards desenvolvidos proporcionam uma visão mais ampla da distribuição
 
 **Dashboard do projeto:**
 
+### 1. Visão Geral
+Apresenta os principais indicadores da base RAIS, proporcionando uma visão consolidada do mercado de trabalho formal de São José dos Campos.
 
 <img width="844" height="467" alt="Captura de tela 2026-12-02 154018 (1)" src="https://github.com/user-attachments/assets/db47d515-459c-4513-9594-c901b782a2c7" />
 
 
+### 2. Análise Setorial
+Permite comparar os diferentes setores econômicos, identificando sua participação na geração de empregos formais e a concentração das atividades produtivas.
 
 <img width="844" height="468" alt="Captura de tela 2026-12-02 154105" src="https://github.com/user-attachments/assets/352df44d-4f07-4711-8e19-7c5fc0fb2498" />
 
+
+### 3. Setores Econômicos — CNAE 2.0
+Apresenta a distribuição das atividades econômicas conforme a Classificação Nacional de Atividades Econômicas (CNAE 2.0).
+
+A análise permite identificar as atividades de maior representatividade, com destaque para a indústria aeronáutica.
 
 
 <img width="842" height="467" alt="Captura de tela 2026-12-02 154127" src="https://github.com/user-attachments/assets/9f5c89ba-4c26-45be-9689-0eccd69117c7" />
 
 
+### 4. Análise por Subsetores
+Examina a distribuição dos vínculos empregatícios entre os subsetores econômicos, permitindo identificar as atividades com maior participação no mercado de trabalho municipal.
+
 
 <img width="839" height="469" alt="image" src="https://github.com/user-attachments/assets/615f57c9-43be-48a5-ba04-73c8a0a2f794" />
 
+
+### 5. Natureza Jurídica
+Apresenta a distribuição dos estabelecimentos e vínculos empregatícios conforme sua natureza jurídica, permitindo compreender a composição jurídica das organizações analisadas.
 
 
 <img width="840" height="468" alt="image" src="https://github.com/user-attachments/assets/fb733475-0dd9-4d55-91f8-560c7e2ad9c2" />
 
 
+### 6. Tamanho das Empresas
+Analisa a distribuição dos vínculos empregatícios de acordo com as faixas de tamanho dos estabelecimentos.
+
+Essa visualização permite comparar a participação dos diferentes portes na estrutura de empregos formais do município.
+
 
 <img width="845" height="471" alt="image" src="https://github.com/user-attachments/assets/d8f43119-b646-482a-b12a-4e4a4d9b9b2e" />
 
+
+### 7. Comércio Exterior
+Apresenta indicadores de exportação, importação e saldo comercial de São José dos Campos, utilizando informações do Comex Stat referentes ao ano de 2024.
+
+A análise inclui os principais produtos comercializados internacionalmente, classificados pela posição SH4.
 
 
 <img width="843" height="469" alt="image" src="https://github.com/user-attachments/assets/8beb684d-5e98-4a54-87f3-75ae437e83e8" />
