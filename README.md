@@ -9,7 +9,6 @@ O projeto tem como objetivo desenvolver uma solução de análise e visualizaç�
 ## Índice
 
 - [Sobre o Projeto API](#sobre-o-projeto-api)
-- [Equipe](#equipe)
 - [Objetivo do Projeto](#objetivo-do-projeto)
 - [Base de dados](#base-de-dados)
 - [Tecnologias utilizadas](#tecnologias-utilizadas)
@@ -147,7 +146,40 @@ O projeto possibilitou transformar uma extensa base de dados pública em informa
 
 Os dashboards desenvolvidos proporcionam uma visão mais ampla da distribuição das atividades econômicas, dos estabelecimentos e dos vínculos empregatícios, contribuindo para a interpretação do perfil produtivo regional.
 
-![Dashboard do projeto](Captura%20de%20tela%202026-12-02%20154018.png)
+
+**Dashboard do projeto:**
+
+
+<img width="844" height="467" alt="Captura de tela 2026-12-02 154018 (1)" src="https://github.com/user-attachments/assets/db47d515-459c-4513-9594-c901b782a2c7" />
+
+
+
+<img width="844" height="468" alt="Captura de tela 2026-12-02 154105" src="https://github.com/user-attachments/assets/352df44d-4f07-4711-8e19-7c5fc0fb2498" />
+
+
+
+<img width="842" height="467" alt="Captura de tela 2026-12-02 154127" src="https://github.com/user-attachments/assets/9f5c89ba-4c26-45be-9689-0eccd69117c7" />
+
+
+
+<img width="839" height="469" alt="image" src="https://github.com/user-attachments/assets/615f57c9-43be-48a5-ba04-73c8a0a2f794" />
+
+
+
+<img width="840" height="468" alt="image" src="https://github.com/user-attachments/assets/fb733475-0dd9-4d55-91f8-560c7e2ad9c2" />
+
+
+
+<img width="845" height="471" alt="image" src="https://github.com/user-attachments/assets/d8f43119-b646-482a-b12a-4e4a4d9b9b2e" />
+
+
+
+<img width="843" height="469" alt="image" src="https://github.com/user-attachments/assets/8beb684d-5e98-4a54-87f3-75ae437e83e8" />
+
+
+
+
+
 ---
 
 ## Minha experiência e aprendizados
